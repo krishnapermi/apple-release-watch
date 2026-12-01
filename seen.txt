@@ -1,3 +1,9 @@
+https://developer.apple.com/news/releases/release-20261130f/ | iOS 27.3 beta 3 (24C5058a)
+https://developer.apple.com/news/releases/release-20261130e/ | iPadOS 27.3 beta 3 (24C5058a)
+https://developer.apple.com/news/releases/release-20261130d/ | macOS 27.3 beta 3 (26C5056a)
+https://developer.apple.com/news/releases/release-20261130c/ | tvOS 27.3 beta 3 (24K5307a)
+https://developer.apple.com/news/releases/release-20261130b/ | visionOS 27.3 beta 3 (24N5307a)
+https://developer.apple.com/news/releases/release-20261130a/ | watchOS 27.3 beta 3 (24S5304a)
 https://developer.apple.com/news/releases/release-20261119b/ | iPadOS 27.3 beta 2 v2 (24C5049f)
 https://developer.apple.com/news/releases/release-20261119a/ | iOS 27.3 beta 2 v2 (24C5049f)
 https://developer.apple.com/news/releases/release-20261118b/ | App Store Connect API 4.6.1
