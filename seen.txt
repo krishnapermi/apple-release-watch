@@ -1,3 +1,4 @@
+https://developer.apple.com/news/releases/release-20261202a/ | HomeView Software 27.2.2 (24V560)
 https://developer.apple.com/news/releases/release-20261130f/ | iOS 27.3 beta 3 (24C5058a)
 https://developer.apple.com/news/releases/release-20261130e/ | iPadOS 27.3 beta 3 (24C5058a)
 https://developer.apple.com/news/releases/release-20261130d/ | macOS 27.3 beta 3 (26C5056a)
