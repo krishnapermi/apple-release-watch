@@ -1,3 +1,4 @@
+https://developer.apple.com/news/releases/release-20261210a/ | HomeView Software 27.3 (24V669)
 https://developer.apple.com/news/releases/release-20261207i/ | App Store Connect Update
 https://developer.apple.com/news/releases/release-20261207h/ | Xcode 27.3 RC (27C47)
 https://developer.apple.com/news/releases/release-20261207g/ | iOS 27.3 RC (24C65)
