@@ -1,3 +1,12 @@
+https://developer.apple.com/news/releases/release-20261214i/ | App Store Connect Update
+https://developer.apple.com/news/releases/release-20261214h/ | Xcode 27.3 (27C47)
+https://developer.apple.com/news/releases/release-20261214g/ | iOS 27.3 (24C69)
+https://developer.apple.com/news/releases/release-20261214f/ | iPadOS 27.3 (24C69)
+https://developer.apple.com/news/releases/release-20261214e/ | macOS 27.3 (26C62)
+https://developer.apple.com/news/releases/release-20261214d/ | tvOS 27.3 (24K312)
+https://developer.apple.com/news/releases/release-20261214c/ | visionOS 27.3 (24N311)
+https://developer.apple.com/news/releases/release-20261214b/ | watchOS 27.3 (24S310)
+https://developer.apple.com/news/releases/release-20261214a/ | iPadOS 26.7.4 (23H226)
 https://developer.apple.com/news/releases/release-20261210a/ | HomeView Software 27.3 (24V669)
 https://developer.apple.com/news/releases/release-20261207i/ | App Store Connect Update
 https://developer.apple.com/news/releases/release-20261207h/ | Xcode 27.3 RC (27C47)

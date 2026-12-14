@@ -1,5 +1,6 @@
 {
  "devnews": [
+  "https://developer.apple.com/news/migrate-users-with-app-replacement",
   "z7a901rb",
   "asa-winners-2026",
   "4o5ie73a",
@@ -188,6 +189,9 @@
   "ty0avr2s"
  ],
  "newsroom": [
+  "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+  "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+  "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
   "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
   "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
   "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
@@ -277,7 +281,8 @@
  "signing": {
   "device": "iPhone17,1",
   "signed": {
-   "24B156": "27.2.1"
+   "24B156": "27.2.1",
+   "24C69": "27.3"
   }
  },
  "system_status": []
