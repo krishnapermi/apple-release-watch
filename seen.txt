@@ -1,3 +1,9 @@
+https://developer.apple.com/news/releases/release-20261215f/ | iOS 27.4 beta (24D5036h)
+https://developer.apple.com/news/releases/release-20261215e/ | iPadOS 27.4 beta (24D5036h)
+https://developer.apple.com/news/releases/release-20261215d/ | macOS 27.4 beta (26D5036g)
+https://developer.apple.com/news/releases/release-20261215c/ | tvOS 27.4 beta (24K5531f)
+https://developer.apple.com/news/releases/release-20261215b/ | visionOS 27.4 beta (24N5531g)
+https://developer.apple.com/news/releases/release-20261215a/ | watchOS 27.4 beta (24S5531e)
 https://developer.apple.com/news/releases/release-20261214i/ | App Store Connect Update
 https://developer.apple.com/news/releases/release-20261214h/ | Xcode 27.3 (27C47)
 https://developer.apple.com/news/releases/release-20261214g/ | iOS 27.3 (24C69)
